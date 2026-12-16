@@ -5,7 +5,7 @@ Flask-WTF==0.12
 Jinja2==2.8
 MarkupSafe==0.23
 WTForms==2.1
-Werkzeug==0.11.4
+Werkzeug==3.1.9
 blinker==1.4
 coverage==4.0.3
 flipflop==1.0
